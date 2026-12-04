@@ -1,4 +1,5 @@
 # Exanima 0.9.5.0 LAN Multiplayer Mod (v0.1.0 Alpha)
+<img width="1024" height="768" alt="ExanimaLAN1#Test" src="https://github.com/user-attachments/assets/ad6809af-7f76-487f-9781-a98e718fa673" />
 
 An unofficial, experimental Windows x64 proxy DLL (`winmm.dll`) that adds 2-player peer-to-peer LAN multiplayer to *Exanima* in **Practice / Arena** mode.
 
