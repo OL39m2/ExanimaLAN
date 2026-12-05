@@ -1,8 +1,0 @@
-﻿  main.cpp
-     Creating library E:\Toolbox\Projects\ExanimaLAN\ExanimaLAN\x64\Release\winmm.lib and object E:\Toolbox\Projects\ExanimaLAN\ExanimaLAN\x64\Release\winmm.exp
-  Generating code
-  0 of 446 functions ( 0.0%) were compiled, the rest were copied from previous compilation.
-    0 functions were new in current compilation
-    0 functions had inline decision re-evaluated but remain unchanged
-  Finished generating code
-  ExanimaLAN.vcxproj -> E:\Toolbox\Projects\ExanimaLAN\ExanimaLAN\x64\Release\winmm.dll
